@@ -1,0 +1,31 @@
+{
+  "name": "@hookrelay/worker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "nest build",
+    "dev": "nest start --watch",
+    "start": "node dist/main.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --experimental-vm-modules ../../node_modules/jest/bin/jest.js --passWithNoTests"
+  },
+  "dependencies": {
+    "@hookrelay/contracts": "workspace:*",
+    "@hookrelay/db": "workspace:*",
+    "@hookrelay/signing": "workspace:*",
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/core": "^12.6.3",
+    "@nestjs/platform-express": "^12.6.3",
+    "bullmq": "^6.7.14",
+    "ioredis": "^6.1.1",
+    "pg": "^8.23.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^12.0.15",
+    "@nestjs/testing": "^12.6.3",
+    "@types/express": "^5.0.0",
+    "@types/pg": "^8.15.0"
+  }
+}

@@ -1,0 +1,8 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+allowBuilds:
+  "@parcel/watcher": true
+  msgpackr-extract: true
+minimumReleaseAgeExclude:
+  - bullmq@6.7.14
