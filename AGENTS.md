@@ -19,6 +19,7 @@ HookRelay is a webhook and event delivery service. Producers send events to an A
 - Never fake it: no in-memory stand-ins for Postgres or Redis, no stubbed success, no skipped or deleted tests to get a pass.
 - Say clearly what you ran, what passed, and what you could not verify.
 - End every milestone by updating `handover.md` and ticking `Roadmap.md`.
+- Commit every update or milestone with a detailed commit message and multi-line description summarizing what changed and why.
 
 ## Code standards
 - TypeScript `strict`. No `any` without a comment explaining why.
